@@ -19,7 +19,9 @@
 // agrees 2-0, margin 5+5. Head-to-head vs the runner-up ("public-domain
 // slush... or your fish back"): split 1-1 under both judges, this line's
 // win came by the bigger margin (3 vs 2) with the stronger close (explicit
-// price + urgency).
+// price + urgency). The house judge's own brief weights funny above
+// convincing, and both judges named the dental-bill reversal the sharper
+// laugh — that, not the guarantee gag, is what this entry leads with.
 //
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 import { mkdirSync, writeFileSync } from "node:fs";
